@@ -1,6 +1,6 @@
 # Code Review Bot - Project Summary
 
-## ✅ What's Built
+## What's Built
 
 A complete AI-powered code review application with:
 
@@ -21,7 +21,7 @@ A complete AI-powered code review application with:
 - **wrangler.toml**: Cloudflare deployment configuration
 - **package.json**: Dependencies and scripts
 
-## 🚀 Key Features
+## Key Features
 
 1. **AI Code Review**: Uses Llama 3.3 (with fallback to 3.1) via Workers AI
 2. **Review History**: Stores all reviews in Durable Objects
@@ -29,14 +29,14 @@ A complete AI-powered code review application with:
 4. **Beautiful UI**: Modern, responsive design with dark theme
 5. **Workflow Coordination**: Architecture ready for Cloudflare Workflows
 
-## 📦 Components Used
+## Components Used
 
-- ✅ **LLM**: Llama 3.3 on Workers AI
-- ✅ **Workflow/Coordination**: Worker-based coordination (Workflows ready)
-- ✅ **User Input**: HTML/CSS/JS frontend (Pages-ready)
-- ✅ **Memory/State**: Durable Objects for review history
+- **LLM**: Llama 3.3 on Workers AI
+- **Workflow/Coordination**: Worker-based coordination (Workflows ready)
+- **User Input**: HTML/CSS/JS frontend (Pages-ready)
+- **Memory/State**: Durable Objects for review history
 
-## 🎯 Deployment Ready
+## Deployment Ready
 
 The project is ready to deploy to Cloudflare with:
 - Worker for API endpoints
@@ -44,7 +44,7 @@ The project is ready to deploy to Cloudflare with:
 - Durable Objects for state
 - Workers AI for LLM
 
-## 📝 Next Steps
+## Next Steps
 
 1. Install dependencies: `npm install`
 2. Login to Cloudflare: `wrangler login`

@@ -1,14 +1,14 @@
-# ⚡ Quick Start Guide
+# Quick Start Guide
 
 Get up and running in 5 minutes!
 
-## 🎯 Prerequisites Check
+## Prerequisites Check
 
 - [ ] Node.js 18+ installed (`node --version`)
 - [ ] npm installed (`npm --version`)
 - [ ] Cloudflare account (free tier works!)
 
-## 🚀 Steps
+## Steps
 
 ### 1. Install & Setup (2 minutes)
 
@@ -48,14 +48,14 @@ Open http://localhost:8787 in your browser.
 4. Wait 5-10 seconds for AI review
 5. Check **Review History** on the right
 
-## ✅ Success!
+## Success!
 
 You should see:
-- ✅ AI-generated code review
-- ✅ Suggestions for improvements
-- ✅ Review saved in history
+- AI-generated code review
+- Suggestions for improvements
+- Review saved in history
 
-## 🌐 Want to Deploy?
+## Want to Deploy?
 
 ```bash
 # Deploy Worker
@@ -65,7 +65,7 @@ npx wrangler deploy
 npx wrangler pages deploy public --project-name=cf-ai-code-review-bot
 ```
 
-## 🐛 Issues?
+## Issues?
 
 See the [Troubleshooting section in README.md](README.md#-troubleshooting)
 

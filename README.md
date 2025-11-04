@@ -1,19 +1,19 @@
-# Code Review Bot 🤖
+# Code Review Bot
 
 > **Note**: This repository should be named with the `cf_ai_` prefix (e.g., `cf_ai_code-review-bot`) when uploaded to GitHub.
 
 An AI-powered code review application built on Cloudflare's platform using Workers AI (Llama 3.3), Workflows, and Durable Objects. This application allows developers to paste code snippets and receive instant AI-powered feedback on bugs, improvements, and best practices.
 
-## 🎯 Features
+## Features
 
-- ✨ **AI-Powered Reviews**: Uses Llama 3.3 through Workers AI to analyze code for bugs, improvements, and best practices
-- 📝 **Multiple Languages**: Supports JavaScript, TypeScript, Python, Java, C++, Go, Rust, PHP, Ruby, and more
-- 💾 **Review History**: Stores all past reviews using Durable Objects for persistent state
-- 🔄 **Workflow Coordination**: Uses Cloudflare Workers for orchestration (Workflows-ready architecture)
-- 🎨 **Beautiful UI**: Modern, responsive frontend with dark theme
-- ⚡ **Fast & Global**: Deployed on Cloudflare's edge network
+- **AI-Powered Reviews**: Uses Llama 3.3 through Workers AI to analyze code for bugs, improvements, and best practices
+- **Multiple Languages**: Supports JavaScript, TypeScript, Python, Java, C++, Go, Rust, PHP, Ruby, and more
+- **Review History**: Stores all past reviews using Durable Objects for persistent state
+- **Workflow Coordination**: Uses Cloudflare Workers for orchestration (Workflows-ready architecture)
+- **Modern UI**: Responsive frontend with dark theme
+- **Fast & Global**: Deployed on Cloudflare's edge network
 
-## 🏗️ Architecture & Components
+## Architecture & Components
 
 This application demonstrates all required components:
 
@@ -22,7 +22,7 @@ This application demonstrates all required components:
 3. **User Input**: Interactive web UI built with HTML/CSS/JS (deployable via Cloudflare Pages)
 4. **Memory/State**: Durable Objects store review history persistently
 
-## 📋 Prerequisites
+## Prerequisites
 
 - **Node.js 18+** and npm
 - **Cloudflare account** with:
@@ -30,7 +30,7 @@ This application demonstrates all required components:
   - Durable Objects enabled (free tier available)
   - Wrangler CLI installed
 
-## 🚀 Quick Start - Running Locally
+## Quick Start - Running Locally
 
 ### Step 1: Install Dependencies
 
@@ -72,7 +72,7 @@ This will start a local development server. You should see output like:
 ```
 ╭─────────────────────────────────────────────────────────────────────╮
 │                                                                       │
-│   ✨  Local:   http://localhost:8787                                 │
+│   Local:   http://localhost:8787                                 │
 │                                                                       │
 ╰─────────────────────────────────────────────────────────────────────╯
 ```
@@ -91,7 +91,7 @@ This will start a local development server. You should see output like:
 5. Wait for the AI review (usually takes 5-10 seconds)
 6. View the review results and check your history
 
-## 🌐 Deployment - Running on Cloudflare
+## Deployment - Running on Cloudflare
 
 ### Option 1: Deploy Worker + Pages (Recommended)
 
@@ -137,7 +137,7 @@ wrangler deploy
 
 Then visit your Worker URL (e.g., `https://code-review-bot.your-subdomain.workers.dev`)
 
-## 🧪 Testing Components
+## Testing Components
 
 ### Test 1: AI Code Review
 
@@ -185,7 +185,7 @@ curl -X POST https://your-worker-url.workers.dev/api/review \
 curl https://your-worker-url.workers.dev/api/history?limit=5
 ```
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 .
@@ -204,7 +204,7 @@ curl https://your-worker-url.workers.dev/api/history?limit=5
 └── PROJECT_SUMMARY.md     # Project overview
 ```
 
-## 🔧 Configuration
+## Configuration
 
 ### Workers AI Models
 
@@ -226,7 +226,7 @@ The Durable Object (`ReviewStore`) is automatically created on first deployment.
 
 Currently uses default Cloudflare bindings. No additional environment variables needed.
 
-## 📡 API Endpoints
+## API Endpoints
 
 ### POST /api/review
 Submit code for AI review.
@@ -272,7 +272,7 @@ Get review history.
 ### GET /api/review?id=review-id
 Get a specific review by ID.
 
-## 🐛 Troubleshooting
+## Troubleshooting
 
 ### Workers AI Not Working
 
@@ -318,27 +318,27 @@ wrangler ai catalog
 3. Check that port 8787 is not in use
 4. Try: `wrangler dev --local` for local-only mode (without Workers AI)
 
-## 📚 Additional Resources
+## Additional Resources
 
 - [Cloudflare Workers Documentation](https://developers.cloudflare.com/workers/)
 - [Workers AI Documentation](https://developers.cloudflare.com/workers-ai/)
 - [Durable Objects Documentation](https://developers.cloudflare.com/durable-objects/)
 - [Wrangler CLI Documentation](https://developers.cloudflare.com/workers/wrangler/)
 
-## 🎓 Assignment Requirements Checklist
+## Assignment Requirements Checklist
 
-- ✅ **LLM**: Uses Llama 3.3 on Workers AI
-- ✅ **Workflow/Coordination**: Worker-based coordination (Workflows-ready)
-- ✅ **User Input**: Interactive web UI (Pages-ready)
-- ✅ **Memory/State**: Durable Objects for persistent storage
-- ✅ **README.md**: This file with clear instructions
-- ✅ **Repository Name**: Should be prefixed with `cf_ai_` (e.g., `cf_ai_code-review-bot`)
+- **LLM**: Uses Llama 3.3 on Workers AI
+- **Workflow/Coordination**: Worker-based coordination (Workflows-ready)
+- **User Input**: Interactive web UI (Pages-ready)
+- **Memory/State**: Durable Objects for persistent storage
+- **README.md**: This file with clear instructions
+- **Repository Name**: Should be prefixed with `cf_ai_` (e.g., `cf_ai_code-review-bot`)
 
-## 📝 License
+## License
 
 MIT
 
-## 🙏 Credits
+## Credits
 
 Built with:
 - Cloudflare Workers
