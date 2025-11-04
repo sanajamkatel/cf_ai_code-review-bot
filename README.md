@@ -4,6 +4,12 @@
 
 An AI-powered code review application built on Cloudflare's platform using Workers AI (Llama 3.3), Workflows, and Durable Objects. This application allows developers to paste code snippets and receive instant AI-powered feedback on bugs, improvements, and best practices.
 
+## Live Demo
+
+**Live Application**: [http://code-review-bot.sadhanajamkatel0010.workers.dev](http://code-review-bot.sadhanajamkatel0010.workers.dev)
+
+> Note: HTTPS will be available once SSL certificate provisioning completes (usually within a few hours). HTTP works perfectly for all features.
+
 ## Features
 
 - **AI-Powered Reviews**: Uses Llama 3.3 through Workers AI to analyze code for bugs, improvements, and best practices
