@@ -1,0 +1,21 @@
+{
+  "name": "cloudflare-code-review-bot",
+  "version": "1.0.0",
+  "description": "AI-powered code review bot using Cloudflare Workers AI",
+  "main": "src/worker.js",
+  "scripts": {
+    "dev": "npx wrangler dev",
+    "deploy": "npx wrangler deploy"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "ai",
+    "code-review"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "wrangler": "3.114.15"
+  }
+}

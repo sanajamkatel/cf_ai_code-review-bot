@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Code Review Bot - AI-Powered Code Analysis</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="header-content">
+                <h1>🤖 Code Review Bot</h1>
+                <p class="subtitle">AI-powered code analysis powered by Llama 3.3</p>
+            </div>
+        </header>
+
+        <main>
+            <div class="review-section">
+                <div class="input-panel">
+                    <div class="panel-header">
+                        <h2>Paste Your Code</h2>
+                        <div class="language-selector">
+                            <label for="language">Language:</label>
+                            <select id="language">
+                                <option value="javascript">JavaScript</option>
+                                <option value="typescript">TypeScript</option>
+                                <option value="python">Python</option>
+                                <option value="java">Java</option>
+                                <option value="cpp">C++</option>
+                                <option value="go">Go</option>
+                                <option value="rust">Rust</option>
+                                <option value="php">PHP</option>
+                                <option value="ruby">Ruby</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                    </div>
+                    <textarea 
+                        id="codeInput" 
+                        placeholder="Paste your code here for AI-powered review...&#10;&#10;Example:&#10;function calculateSum(a, b) {&#10;  return a + b;&#10;}"
+                        rows="15"
+                    ></textarea>
+                    <button id="reviewBtn" class="review-button">
+                        <span class="button-text">Review Code</span>
+                        <span class="button-loader" style="display: none;">⏳ Reviewing...</span>
+                    </button>
+                </div>
+
+                <div class="output-panel" id="outputPanel" style="display: none;">
+                    <div class="panel-header">
+                        <h2>Review Results</h2>
+                        <button id="clearBtn" class="clear-button">Clear</button>
+                    </div>
+                    <div id="reviewOutput" class="review-output"></div>
+                </div>
+            </div>
+
+            <div class="history-section">
+                <div class="history-header">
+                    <h2>Review History</h2>
+                    <button id="refreshHistoryBtn" class="refresh-button">🔄 Refresh</button>
+                </div>
+                <div id="historyList" class="history-list">
+                    <div class="loading">Loading history...</div>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <p>Powered by Cloudflare Workers AI (Llama 3.3) | Workflows | Durable Objects</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
+
