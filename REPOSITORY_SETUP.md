@@ -5,9 +5,9 @@
 **IMPORTANT**: When uploading this project to GitHub, the repository name **must** be prefixed with `cf_ai_`.
 
 ### Examples:
-- ✅ `cf_ai_code-review-bot`
-- ✅ `cf_ai_review-bot`
-- ✅ `cf_ai_cloudflare-ai-app`
+- `cf_ai_code-review-bot`
+- `cf_ai_review-bot`
+- `cf_ai_cloudflare-ai-app`
 
 ### Current Directory Name
 The current directory is named `Cloudfare` (with a typo). Consider renaming it to match the GitHub repository name:
@@ -38,15 +38,15 @@ mv Cloudfare cf_ai_code-review-bot
 
 ## Required Files Checklist
 
-- ✅ `README.md` - Main documentation (required)
-- ✅ `package.json` - Dependencies
-- ✅ `wrangler.toml` - Cloudflare configuration
-- ✅ `src/worker.js` - Main Worker
-- ✅ `src/durable-object.js` - Durable Object
-- ✅ `public/index.html` - Frontend
-- ✅ `public/styles.css` - Styling
-- ✅ `public/app.js` - Frontend logic
-- ✅ `.gitignore` - Git ignore rules
+- `README.md` - Main documentation (required)
+- `package.json` - Dependencies
+- `wrangler.toml` - Cloudflare configuration
+- `src/worker.js` - Main Worker
+- `src/durable-object.js` - Durable Object
+- `public/index.html` - Frontend
+- `public/styles.css` - Styling
+- `public/app.js` - Frontend logic
+- `.gitignore` - Git ignore rules
 
 ## Deployment Links
 
